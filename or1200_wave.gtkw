@@ -1,0 +1,31 @@
+[*]
+[*] GTKWave Analyzer v3.3.128 (w)1999-2026 BSI
+[*] Tue Dec  8 12:10:40 2026
+[*]
+[dumpfile] "D:\OPENRISC_Project\official_source\or1200-master\or1200_wave.vcd"
+[savefile] "D:\OPENRISC_Project\official_source\or1200-master\or1200_wave.gtkw"
+[timestart] 0
+[size] 1920 973
+[pos] -187 -184
+*-16.295429 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[treeopen] or1200_tb.
+[sst_width] 280
+[signals_width] 180
+[sst_expanded] 1
+[sst_vpaned_height] 286
+@28
+or1200_tb.clk_i
+or1200_tb.rst_i
+or1200_tb.iwb_clk_i
+or1200_tb.dwb_clk_i
+or1200_tb.iwb_cyc_o
+or1200_tb.iwb_stb_o
+@22
+or1200_tb.iwb_adr_o[31:0]
+@28
+or1200_tb.dwb_cyc_o
+or1200_tb.dwb_stb_o
+@29
+or1200_tb.sig_tick
+[pattern_trace] 1
+[pattern_trace] 0
